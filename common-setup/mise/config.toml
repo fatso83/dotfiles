@@ -60,6 +60,8 @@ uv = "latest"
 "npm:typescript"           = "latest"
 "npm:ngrok" = { version = "latest", allow_builds = true }   # postinstall script downloads the binary
 pnpm = "latest"                           # registry binary (aqua:pnpm/pnpm), not npm:pnpm
+"npm:vercel" = "latest"
+"aqua:auth0/auth0-cli" = "latest"         # Go binary (auth0), not the npm "auth0" SDK
 
 # ---- Python CLIs (previously pip --user from python.local) ----
 "pypi:poetry" = "latest"
