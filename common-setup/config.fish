@@ -11,3 +11,7 @@ if test -x $HOME/.local/bin/mise
 end
 
 starship init fish | source
+
+
+# Added by Antigravity CLI installer
+set -gx PATH "/Users/carlerik/.local/bin" $PATH
