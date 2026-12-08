@@ -11,6 +11,7 @@
 .tmux/sinon.dir common-setup/tmux/sinon.dir
 .tmux/sinon.proj common-setup/tmux/sinon.proj
 .bash_completion.d common-setup/bash_completion.d
+.gemini/bin/sync-permissions.py common-setup/gemini/bin/sync-permissions.py
 .vim common-setup/vim/dotvim
 .ssh/allowed_signers common-setup/allowed_signers
 bin/README.md utils/scripts/README.md
